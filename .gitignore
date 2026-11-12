@@ -7,7 +7,19 @@
 *.pem.*
 *.ppk
 *.key
+*.p12
+*.pfx
 credentials
+
+# Local infrastructure state and private evidence
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+private/
+raw-evidence/
 
 # Local editor and operating-system files
 .DS_Store

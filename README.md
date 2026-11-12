@@ -1,5 +1,7 @@
 # AWS Cloud Labs
 
+**Ivan Garza · AWS Certified Cloud Practitioner (CLF-C02) · [devgarza-ai](https://github.com/devgarza-ai)**
+
 A portfolio of hands-on AWS projects covering storage, compute, networking, databases, identity, serverless architecture, observability, and layered network security. Each project was built in a personal AWS account, validated against a defined objective, and cleaned up after verification.
 
 ## Projects
