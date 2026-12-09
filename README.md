@@ -26,3 +26,9 @@ Each lab documents the project objective, architecture or configuration, impleme
 Credentials, private keys, signed URLs, account identifiers, email addresses, and temporary service endpoints are excluded. Console evidence was reviewed during implementation, while the public repository retains only the technical result needed to explain each project.
 
 Labs 01–06 and 08 used US East (Ohio), `us-east-2`, for regional resources. Lab 07 used US East (N. Virginia), `us-east-1`. IAM resources are global.
+
+## Related portfolio and current progression
+
+These eight AWS labs provide the service and troubleshooting foundations for the [Resilient AWS CloudOps Web Service](https://github.com/devgarza-ai/aws-resilient-cloudops-service), which documents a console-built architecture and measured recovery exercise. The separate [Terraform practice](https://github.com/devgarza-ai/terraform-practice) repository builds infrastructure-as-code skills, including two new guided local [module and input-guardrail exercises](https://github.com/devgarza-ai/terraform-practice/tree/main/reinforcement). Those configuration-only plans do not add AWS deployments to this lab index.
+
+[Cloud engineering foundations](https://github.com/devgarza-ai/git-practice) · [Python Cloud Resource Lab](https://github.com/devgarza-ai/python-cloud-resource-lab) · [Terraform practice](https://github.com/devgarza-ai/terraform-practice)
